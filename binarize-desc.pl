@@ -8,7 +8,7 @@
 
 use Carp;
 
-require "PrefixBits.pl";
+require "./PrefixBits.pl";
 
 # "perl -w" warns about variables only used once (it assumes they are a
 # typo). This ugliness gets rid of this warning. Is there a more sensible way?
